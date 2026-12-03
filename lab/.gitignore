@@ -7,3 +7,4 @@ __pycache__/
 __pycache__/
 # File chứa chữ người học (mẫu để gắn nhãn, log pro user): KHÔNG push
 work/_private/
+data/pro_user/
