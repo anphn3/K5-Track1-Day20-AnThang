@@ -18,9 +18,13 @@
 
 **Câu hỏi Snoop và câu trả lời** (ảnh chụp): ![](./img/snoop-1.png)
 
-> ⚠️ Phần này người trong nhóm phải tự làm trong app: hỏi Snoop một câu về bài đang học, chụp màn hình, lưu vào `work/img/snoop-1.png`, rồi viết 2–3 câu nhận xét bên dưới.
+**Câu hỏi tự gõ** (An): nhờ Snoop giải thích phần "chi phí mỗi việc thành công", đặc biệt là công thức.
+**Snoop trả lời:** đi thẳng vào công thức. **Tử số** = tổng mọi chi phí hệ thống phải trả (token của mọi lần chạy và chạy lại, thời gian người duyệt, thời gian người làm lại). **Mẫu số** = chỉ những việc xong kiểm chứng được (ticket đúng chính sách, không bị mở lại). Kèm ví dụ LogiX ra 0,087 đô / ticket.
 
-Câu trả lời đó có giúp bạn hiểu không, vì sao: *(người chụp ảnh điền)*
+**Câu trả lời đó có giúp bạn hiểu không, vì sao:** **Có**, giúp hiểu rõ bản chất công thức, nhưng có một lỗi số liệu cần soi lại.
+- **Điểm tốt:** trả lời đúng trọng tâm. Tách rạch ròi tử số (gom đủ chi phí ẩn như chạy lại, người duyệt và người sửa) với mẫu số (chỉ đếm đầu ra đạt chuẩn, để không tính ảo). Có ví dụ cụ thể nên dễ hình dung cách áp dụng.
+- **Điểm chưa ổn:** ví dụ ghi "token 12 lần chạy × 0,011 đô = 13,2 đô", nhưng 12 × 0,011 = 0,132 đô. Tổng 61,2 đô và kết quả 0,087 đô (61,2 / 700) lại khớp với **1.200** lần chạy, nên lỗi nằm ở một chữ số trong bước trung gian. Con số này cũng hợp lý hơn với 700 ticket xong. Người học không nhẩm lại sẽ dễ rối hoặc tin nhầm.
+- **Liên hệ với việc đo:** log chỉ cho biết Snoop có trả lời và trả lời nhanh hay chậm (`do_tre_ms`), không cho biết câu trả lời **đúng** hay sai. Muốn đo chất lượng câu trả lời phải đọc nội dung, như phần chấm 5 câu trả lời ở Chặng 4.
 
 ## Core Action Card (Bước 2)
 
