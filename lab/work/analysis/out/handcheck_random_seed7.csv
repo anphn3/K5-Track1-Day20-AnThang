@@ -1,0 +1,11 @@
+﻿ma_hv,video,do_dai_giay,cov,cov_cap,raw_cov,has_ended,ket_qua_luat,ket_luan_tay,khop,ghi_chu
+HV365409,d04-r3-v01,233.3,1.0,1.0,1.0,True,xem_het,,,
+HV16618D,d08-r1-v04,170.5,1.0,1.0,1.0,True,xem_het,,,
+HV344230,d09-r2-v04,230.7,0.54,0.54,0.712,False,chua,,,
+HV7C681A,d09-r2-v04,230.7,0.0,0.0,0.0,False,chua,,,
+HV9C72DE,d01-r1-v01,343.8,1.0,1.0,1.072,True,xem_het,,,
+HVD0A749,d04-r3-v05,166.8,0.0,0.0,0.0,False,chua,,,
+HV54F4B8,d03-r2-v06,190.9,0.357,0.357,0.454,False,chua,,,
+HVD93E5A,d06-r1-v04,212.9,1.0,1.0,1.0,True,xem_het,,,
+HVD8E30F,d04-v01-four-part-prompt,462.4,0.021,0.021,0.021,False,chua,,,
+HVFAD227,d03-r2-v01,229.2,0.139,0.139,0.153,False,chua,,,

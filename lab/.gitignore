@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+# --- thêm cho khung phân tích ---
+.venv/
+__pycache__/
+# File chứa chữ người học (mẫu để gắn nhãn, log pro user): KHÔNG push
+work/_private/

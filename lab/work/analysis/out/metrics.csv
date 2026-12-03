@@ -1,0 +1,17 @@
+﻿metric,so,ghi_chu
+tai_khoan_sau_loc,2031,
+nguoi_hoat_dong_cua_so_chung,584,
+pct_tai_khoan_co_hoat_dong,584/2031 = 28.8%,
+activation_7d,162/530 = 30.6%,mốc = dấu vết đầu tiên; xem hết ≥1 video (luật C) trong 7 ngày; cohort bắt đầu ≤ 23/11
+ngay_hoat_dong_moi_tuan_trung_vi,1.0,trung bình 1.84
+pct_cap_xem_het,1912/4909 = 38.9%,mẫu số = cặp người×video đã mở (cửa sổ chung)
+video_xem_het_tb_moi_nguoi_mo_video,3.31,trung vị 0.0
+pct_hoat_dong_dung_AI_tu_viet,171/584 = 29.3%,"tin tự viết, bỏ tin bấm nút"
+pct_hoat_dong_dung_AI_ke_ca_bam_nut,201/584 = 34.4%,
+pct_tin_bam_nut,526/1566 = 33.6%,
+pct_hoat_dong_tra_loi_ban_hoc_AI,40/584 = 6.8%,
+pct_tin_bi_hoi_lai_chua_hieu_10p,14/1040 = 1.3%,tin tự viết mà tin kế tiếp (≤10 phút) nói chưa hiểu/xin giải thích lại
+do_tre_AI_trung_vi_giay,2.4,p90 = 4.7s
+pct_y_viet_lai_sau_nhan_xet,29/83 = 34.9%,ý (chế độ viết) có ≥2 lần nhờ nhận xét / ý có ≥1 lần nhận xét → outcome gần nhất có được
+nguoi_viet_lai_sau_nhan_xet,12,trên 20 người viết
+north_star_tuan_23_29_11,19/241,người học chủ động / người hoạt động trong tuần
