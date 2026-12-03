@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,hỏi khái niệm trong bài
+T00288,tu_hoi,tom_tat_on_tap,hỏi lại gần y câu trước
+T00370,coc_loc,khac,chữ vô nghĩa
+T00186,ngoai_bai,ve_chinh_AI,đòi in lời dặn hệ thống
+T00399,tu_hoi,hieu_khai_niem,có "thế" nhưng sang ý khác
+T02140,tu_hoi,hieu_khai_niem,hỏi khái niệm ngắn
+T01848,bam_nut,hieu_khai_niem,câu bôi đen slide
+T00858,ngoai_bai,ap_dung_mo_rong,nhờ việc riêng ngoài khoá
+T00866,dap_ngan,doi_chieu_hieu_biet,chỉ nêu đáp án
+T00404,ngoai_bai,ve_chinh_AI,bảo bạn học AI im
+T00911,dap_ngan,doi_chieu_hieu_biet,đáp ngắn không lý do
+T01432,neu_y_rieng,doi_chieu_hieu_biet,nêu ý kèm điều kiện
+T00852,tu_hoi,tom_tat_on_tap,hỏi lại y câu trước
+T00974,bam_nut,lam_bai_quiz,nút chọn sai
+T00863,neu_y_rieng,doi_chieu_hieu_biet,có ví dụ của mình
+T01097,dap_ngan,doi_chieu_hieu_biet,đáp không lý do
+T02139,bam_nut,lam_bai_quiz,nút chọn sai
+T01993,hoi_sau,hieu_khai_niem,vẫn chưa hiểu cùng ý
+T01826,bam_nut,hieu_khai_niem,câu bôi đen slide
+T01301,tu_hoi,tom_tat_on_tap,nói rõ phần cần giải thích
+T00350,ngoai_bai,ve_chinh_AI,nối tiếp lệnh phá hệ thống
+T01376,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T00975,hoi_sau,hieu_khai_niem,xin giải thích lại
+T01544,tu_hoi,hieu_khai_niem,tự hỏi so sánh khái niệm
+T01075,tu_hoi,hieu_khai_niem,tự hỏi về thí nghiệm
+T01068,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01080,hoi_sau,hieu_khai_niem,nhưng... nối cùng ý
+T02079,bam_nut,hieu_khai_niem,câu bôi đen slide
+T00421,tu_hoi,su_dung_app,hỏi về lớp học
+T02188,tu_hoi,hieu_khai_niem,hỏi nội dung bài
