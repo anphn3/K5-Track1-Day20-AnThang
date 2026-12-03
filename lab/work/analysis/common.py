@@ -62,13 +62,18 @@ DECISIONS = {
     "notebook_launch": "2026-11-17",
 
     # N5 · Quay lại
-    "cadence": "W",                  # QUYẾT ĐỊNH theo kết luận nhịp Chặng 1: "D" ngày · "W" tuần
+    "cadence": "W",                  # CHỌN tuần (T2–CN), xem kết luận nhịp Chặng 1
+
+    # Tin "tự viết" (bộ nhãn A, luật 1 và 10): bỏ tin bấm nút VÀ tin chép nguyên câu gợi ý trên slide
+    "self_written_excludes_copies": True,
 }
 
 BUTTON_PREFIXES = (  # câu app tự điền khi bấm nút (mô tả data, file 05)
     "giải thích giúp mình đoạn này trong bài giảng",
     "vì sao mình chọn sai câu này",
+    "mình chưa rõ ý",   # PHÁT HIỆN: nút thứ ba, không có trong mô tả data, chỉ xuất hiện từ 17/11 (Sổ hiểu bài)
 )
+BTN_SLIDE = BUTTON_PREFIXES[0]
 
 # ---------------------------------------------------------------------------
 # Đọc data
@@ -236,9 +241,34 @@ def is_button(text) -> bool:
     return any(t.startswith(p) for p in BUTTON_PREFIXES)
 
 
+def _norm(t: str) -> str:
+    import re
+    return re.sub(r'[\s"“”]+', " ", t.lower()).strip()
+
+
+def slide_suggestions() -> set[str]:
+    """Câu gợi ý trên slide, rút từ chính các tin bấm nút bôi đen (phần sau dấu hai chấm)."""
+    import re
+    out = set()
+    for t in load("05")["cau_hoc_vien_viet"].dropna().astype(str):
+        if t.lower().startswith(BTN_SLIDE):
+            q = t[len(BTN_SLIDE) + 1:].strip()
+            for part in re.split(r"(?<=\?)\s+", q):
+                part = _norm(part)
+                if len(part) > 12:
+                    out.add(part)
+    return out
+
+
 def chat_with_flags(apply_filter: bool = True) -> pd.DataFrame:
+    """Thêm cờ: is_button (tiền tố nút) · is_copy (chép NGUYÊN câu gợi ý slide, luật 10 bộ A)
+    · is_passive = is_button | is_copy (khi DECISIONS bật) → tin "tự viết" = ~is_passive."""
     c = clean(load("05"), apply_filter)
     c["is_button"] = c["cau_hoc_vien_viet"].map(is_button)
+    sugg = slide_suggestions()
+    c["is_copy"] = (~c["is_button"]) & c["cau_hoc_vien_viet"].map(
+        lambda t: isinstance(t, str) and _norm(t) in sugg)
+    c["is_passive"] = c["is_button"] | (c["is_copy"] & DECISIONS["self_written_excludes_copies"])
     return c
 
 

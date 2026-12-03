@@ -1,45 +1,45 @@
 ﻿nga_re,phuong_an,so,ghi_chu
 N1,A · không lọc: số tài khoản,2115,
 N1,A · không lọc: người hoạt động (cửa sổ chung),598,
-N1,A · không lọc: % người hoạt động có ≥1 tin tự viết cho AI,180/598 = 30.1%,
-N1,A · không lọc: tin tự viết / người có tin,6.61,
-N1,A · không lọc: % cặp người×video xem hết,1916/5027 = 38.1%,
+N1,A · không lọc: % người hoạt động có ≥1 tin tự viết cho AI,169/598 = 28.3%,
+N1,A · không lọc: tin tự viết / người có tin,6.25,
+N1,A · không lọc: % cặp người×video xem hết,1985/5027 = 39.5%,
 N1,A · không lọc: top-10 người nhắn nhiều nhất thuộc nhóm,"AI20K Level 3-4×8, dev×2",#1 = HV2F457E (48 tin)
 N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): số tài khoản",2036,
 N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): người hoạt động (cửa sổ chung)",588,
-N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): % người hoạt động có ≥1 tin tự viết cho AI",175/588 = 29.8%,
-N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): tin tự viết / người có tin",6.34,
-N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): % cặp người×video xem hết",1912/4928 = 38.8%,
+N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): % người hoạt động có ≥1 tin tự viết cho AI",164/588 = 27.9%,
+N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): tin tự viết / người có tin",5.95,
+N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): % cặp người×video xem hết",1981/4928 = 40.2%,
 N1,"B · chỉ lọc theo tên nhóm (dev, labcoach-k3, (không ghi)): top-10 người nhắn nhiều nhất thuộc nhóm",AI20K Level 3-4×10,#1 = HV2F457E (48 tin)
 N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): số tài khoản,2031,
 N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): người hoạt động (cửa sổ chung),584,
-N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): % người hoạt động có ≥1 tin tự viết cho AI,171/584 = 29.3%,
-N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): tin tự viết / người có tin,6.08,
-N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): % cặp người×video xem hết,1912/4909 = 38.9%,
+N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): % người hoạt động có ≥1 tin tự viết cho AI,160/584 = 27.4%,
+N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): tin tự viết / người có tin,5.66,
+N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): % cặp người×video xem hết,1981/4909 = 40.4%,
 N1,C · lọc nhóm + 5 TK theo hành vi (CHỌN): top-10 người nhắn nhiều nhất thuộc nhóm,AI20K Level 3-4×10,#1 = HV2F457E (48 tin)
 N2,"A · có dấu vết tự làm, TOÀN BỘ data 10/09–30/11",669,trộn các file ghi từ ngày khác nhau
 N2,"B · có dấu vết tự làm, cửa sổ chung 2026-10-07–30/11 (CHỌN)",584,
 N2,C · như B nhưng tính cả 06 (lời bạn học AI hiện ra),584,+0 người chỉ 'được AI nói với'
 N2,"D · chỉ người có phiên app (02), cửa sổ chung",584,
 N2,Người (cửa sổ chung) chỉ có chat mà không có phiên/video,0,vẫn tính là hoạt động: gửi tin là hành động thật
-N2,% dùng trợ giảng AI (tin tự viết) · A toàn bộ data,256/669 = 38.3%,
-N2,% dùng trợ giảng AI (tin tự viết) · B cửa sổ chung (CHỌN),171/584 = 29.3%,
-N2,% dùng trợ giảng AI · SAI: tử số toàn bộ data / mẫu số chỉ người có phiên (02),256/584 = 43.8%,"tử, mẫu khác nhóm và khác kỳ → vô nghĩa"
+N2,% dùng trợ giảng AI (tin tự viết) · A toàn bộ data,245/669 = 36.6%,
+N2,% dùng trợ giảng AI (tin tự viết) · B cửa sổ chung (CHỌN),160/584 = 27.4%,
+N2,% dùng trợ giảng AI · SAI: tử số toàn bộ data / mẫu số chỉ người có phiên (02),245/584 = 42.0%,"tử, mẫu khác nhóm và khác kỳ → vô nghĩa"
 N3,[open] A · có sự kiện video_ended,2220/9574 = 23.2%,
 N3,[open] B · đã phát KHÔNG trùng ≥ 90%,2150/9574 = 22.5%,
 N3,[open] B' · cộng thẳng (CÓ trùng) ≥ 90%,2214/9574 = 23.1%,683 lượt > 100% → cộng trùng là sai
-N3,[open] C · không trùng + cắt phần phát nhanh hơn 2× đồng hồ ≥ 90%,2000/9574 = 20.9%,
+N3,[open] C · không trùng + cắt phần phát nhanh hơn 2× đồng hồ ≥ 90%,2076/9574 = 21.7%,
 N3,[pair] A · có sự kiện video_ended,1975/4909 = 40.2%,
 N3,[pair] B · đã phát KHÔNG trùng ≥ 90%,2032/4909 = 41.4%,
 N3,[pair] B' · cộng thẳng (CÓ trùng) ≥ 90%,2089/4909 = 42.6%,941 lượt > 100% → cộng trùng là sai
-N3,[pair] C · không trùng + cắt phần phát nhanh hơn 2× đồng hồ ≥ 90% (CHỌN),1912/4909 = 38.9%,
-N3,[pair] độ nhạy: C với ngưỡng 80%,2024/4909 = 41.2%,
-N3,[pair] độ nhạy: C với ngưỡng 95%,1803/4909 = 36.7%,
-N3,[pair] độ nhạy: C với ngưỡng 100%,1664/4909 = 33.9%,
+N3,[pair] C · không trùng + cắt phần phát nhanh hơn 2× đồng hồ ≥ 90% (CHỌN),1981/4909 = 40.4%,
+N3,[pair] độ nhạy: C với ngưỡng 80%,2040/4909 = 41.6%,
+N3,[pair] độ nhạy: C với ngưỡng 95%,1910/4909 = 38.9%,
+N3,[pair] độ nhạy: C với ngưỡng 100%,1811/4909 = 36.9%,
 N3,[pair] có video_ended nhưng đã phát < 90%,95,trong đó < 50%: 60 (tua tới cuối)
 N3,[pair] đã phát ≥ 90% nhưng KHÔNG có video_ended,152,dừng trước giây cuối
-N3,[pair] B đạt nhưng C không đạt (phát nhanh hơn 2× đồng hồ),120,
-N3,% người (đã mở video) có ≥1 video xem hết theo C,182/577 = 31.5%,
+N3,[pair] B đạt nhưng C không đạt (phát nhanh hơn 2× đồng hồ),51,
+N3,% người (đã mở video) có ≥1 video xem hết theo C,184/577 = 31.9%,
 N4,mở tab sổ / toàn bộ tài khoản (sau lọc),109/2031 = 5.4%,
 N4,mở tab sổ / người hoạt động cửa sổ chung (07/10–30/11),109/584 = 18.7%,
 N4,mở tab sổ / người hoạt động TỪ 2026-11-17,109/310 = 35.2%,

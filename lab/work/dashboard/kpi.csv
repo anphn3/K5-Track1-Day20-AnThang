@@ -1,7 +1,7 @@
 the,con_so,dinh_nghia,mau_so,so_voi,output_hay_outcome
-TODO thẻ 1,?,định nghĩa một dòng,chia cho ai,so với gì (vd. trước/sau 17/11),outcome
-TODO thẻ 2,?,,,,
-TODO thẻ 3,?,,,,
-TODO thẻ 4,?,,,,
-TODO thẻ 5,?,,,,
-TODO thẻ 6,?,,,,
+Người học chủ động / tuần (North Star),20/241 = 8.3%,Trong tuần: xem hết ≥1 video VÀ (≥1 tin tự viết cho AI HOẶC ≥1 ý trong Sổ hiểu bài),người hoạt động trong tuần 23–29/11,13.4% tuần 09–15/11 · 19.2% tuần 16–22/11,outcome (gần)
+Ý trong sổ được viết lại sau nhận xét,29/83 = 34.9%,Ý có ≥2 lần nhờ Snoop nhận xét / ý có ≥1 lần nhận xét,83 ý đã được nhận xét (của 20 người viết),chỉ 21/310 = 6.8% người hoạt động từ 17/11 viết ≥1 ý,outcome
+Cặp người×video được xem hết,1981/4909 = 40.4%,Đã phát ≥90% độ dài (hợp đoạn; bỏ phần phát nhanh hơn 2× thời gian thực),4909 cặp người×video đã mở (07/10–30/11),ngày học 6–10: 54.8% · ngày 16+: 3.1%,output
+Kích hoạt trong 7 ngày,162/530 = 30.6%,Xem hết ≥1 video trong 7 ngày kể từ dấu vết đầu tiên,530 người bắt đầu từ 07/10 đến 23/11 (đủ 7 ngày),không giới hạn 7 ngày: 184/577 = 31.9% người mở video có ≥1 video xem hết,output
+Quay lại tuần kế tiếp,227/530 = 42.8%,Có hoạt động ở tuần ngay sau tuần đầu tiên,530 người có tuần kế tiếp nằm trọn trong data,sau 2 tuần: 173/506 = 34.2%,output
+Người hoạt động có tự viết cho AI,160/584 = 27.4%,≥1 tin tự gõ (bỏ tin bấm nút và tin chép nguyên câu gợi ý slide),584 người hoạt động 07/10–30/11,34.4% nếu tính cả tin bấm nút,output
