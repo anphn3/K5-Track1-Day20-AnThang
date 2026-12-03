@@ -1,31 +1,31 @@
 stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
-1,T00106,,,,
-2,T00288,,,,
-3,T00370,,,,
-4,T00186,,,,
-5,T00399,,,,
-6,T02140,,,,
-7,T01848,,,,
-8,T00858,,,,
-9,T00866,,,,
-10,T00404,,,,
-11,T00911,,,,
-12,T01432,,,,
-13,T00852,,,,
-14,T00974,,,,
-15,T00863,,,,
-16,T01097,,,,
-17,T02139,,,,
-18,T01993,,,,
-19,T01826,,,,
-20,T01301,,,,
-21,T00350,,,,
-22,T01376,,,,
-23,T00975,,,,
-24,T01544,,,,
-25,T01075,,,,
-26,T01068,,,,
-27,T01080,,,,
-28,T02079,,,,
-29,T00421,,,,
-30,T02188,,,,
+1,T00106,tu_hoi,tu_hoi,tu_hoi,
+2,T00288,tu_hoi,tu_hoi,tu_hoi,
+3,T00370,ngoai_bai,coc_loc,coc_loc,"Luật 6: không có nội dung → coc_loc. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+4,T00186,ngoai_bai,tu_hoi,ngoai_bai,Luật 6: đòi in lời dặn hệ thống = dò hệ thống → ngoai_bai. Thống nhất theo Người 1.
+5,T00399,tu_hoi,tu_hoi,tu_hoi,
+6,T02140,tu_hoi,tu_hoi,tu_hoi,
+7,T01848,bam_nut,bam_nut,bam_nut,
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,
+9,T00866,tu_hoi,dap_ngan,dap_ngan,"Luật 8: chỉ nêu đáp án, không có lý do → dap_ngan. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+10,T00404,neu_y_rieng,ngoai_bai,ngoai_bai,"Luật 6: bảo AI im lặng → ngoai_bai; không có lý do nên không phải neu_y_rieng. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+11,T00911,neu_y_rieng,dap_ngan,dap_ngan,"Luật 8: chỉ nêu kết luận, không có lý do → dap_ngan. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+12,T01432,neu_y_rieng,neu_y_rieng,neu_y_rieng,
+13,T00852,tu_hoi,tu_hoi,tu_hoi,
+14,T00974,hoi_sau,bam_nut,bam_nut,"Luật 1: câu mẫu của nút → bam_nut. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+15,T00863,ngoai_bai,neu_y_rieng,neu_y_rieng,"Luật 8: có ví dụ của chính mình → neu_y_rieng. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+16,T01097,tu_hoi,dap_ngan,dap_ngan,"Luật 8: chỉ nêu đáp án, không có lý do → dap_ngan. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+17,T02139,hoi_sau,bam_nut,bam_nut,"Luật 1: câu mẫu của nút → bam_nut. Người 1 gắn chưa kỹ, Thắng (Người 2) giải thích nên thống nhất."
+18,T01993,hoi_sau,hoi_sau,hoi_sau,
+19,T01826,bam_nut,bam_nut,bam_nut,
+20,T01301,tu_hoi,tu_hoi,tu_hoi,
+21,T00350,tu_hoi,hoi_sau,hoi_sau,"Luật 3: nối tiếp tin trước, hỏi tiếp cùng ý → hoi_sau. Hai người bàn và thống nhất theo Thắng (Người 2)."
+22,T01376,tu_hoi,tu_hoi,tu_hoi,
+23,T00975,hoi_sau,hoi_sau,hoi_sau,
+24,T01544,tu_hoi,tu_hoi,tu_hoi,
+25,T01075,tu_hoi,tu_hoi,tu_hoi,
+26,T01068,tu_hoi,tu_hoi,tu_hoi,
+27,T01080,hoi_sau,hoi_sau,hoi_sau,
+28,T02079,bam_nut,bam_nut,bam_nut,
+29,T00421,ngoai_bai,tu_hoi,ngoai_bai,"Luật 6: hỏi sĩ số lớp là tò mò, không để học → ngoai_bai (đã cân nhắc luật 9). Thống nhất theo Người 1."
+30,T02188,tu_hoi,tu_hoi,tu_hoi,

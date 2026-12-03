@@ -1,0 +1,11 @@
+﻿ma_hv,video,do_dai_giay,cov,cov_cap,raw_cov,has_ended,ket_qua_luat,ket_luan_tay,khop,ghi_chu
+HVD29C27,d27-r1-v02,420.4,0.868,0.012,0.868,True,chua,chua,co,"phát 365 giây video trong 0 giây thực = kéo thanh tua; video_ended do tua tới cuối"
+HV702F6E,d15-r1-v02,198.9,1.0,1.0,1.0,True,xem_het,xem_het,co,"1 lượt phát liền mạch từ đầu tới cuối, thời gian thực ≈ độ dài"
+HV0E095B,d01-r1-v05,276.8,0.0,0.0,0.0,False,chua,chua,co,"chỉ có video_opened, không phát giây nào"
+HV8EC1FC,d26-r1-v05,570.0,0.0,0.0,0.0,False,chua,chua,co,"chỉ có video_opened, không phát giây nào"
+HV0158DA,d10-r2-v01,283.6,1.0,1.0,1.0,True,xem_het,xem_het,co,"phát liền mạch, có video_ended, thời gian thực khớp"
+HV40DBB4,d09-r2-v02,217.7,1.0,1.0,1.187,True,xem_het,xem_het,co,"xem hết, có tua lại một đoạn (cộng thẳng 119%)"
+HV8B8633,d01-r1-v04,122.5,1.0,1.0,1.0,True,xem_het,xem_het,co,"phát liền mạch, có video_ended"
+HVCE6EA1,d01-r1-v01,343.8,0.949,0.306,1.013,False,chua,chua,co,"phát 292 giây trong 12 giây thực = kéo thanh tua; luật B (không chặn) sẽ nói xem hết"
+HV54D5F1,d05-r2-v04,197.9,1.0,1.0,2.74,True,xem_het,xem_het,co,"xem hết rồi xem lại gần 2 lần nữa (cộng thẳng 274%)"
+HV2CCF09,d06-r1-v06,251.9,1.0,1.0,1.0,True,xem_het,xem_het,co,"phát liền mạch, có video_ended"

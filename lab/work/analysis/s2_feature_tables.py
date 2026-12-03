@@ -9,10 +9,11 @@ Ra (đều là bảng ĐÃ TỔNG HỢP / không có chữ người học, đư�
 import numpy as np
 import pandas as pd
 
-from common import DECISIONS, chat_with_flags, clean, load, save, video_views
+from common import DECISIONS, chat_with_flags, clean, in_window, load, save, video_views
 
 # ---- Video: bỏ dở ở đâu ------------------------------------------------------
 vv = video_views("pair")
+vv = in_window(vv.rename(columns={"t_first": "_t"}))      # cùng mẫu số 4909 cặp với thẻ "% cặp xem hết"
 vv = vv[vv["do_dai_giay"].notna()]
 grid = np.arange(0, 101)
 counts = np.zeros_like(grid)
@@ -27,13 +28,13 @@ save(pd.DataFrame({"pct_video": grid, "so_luot_con_xem": counts, "mau_so_luot": 
 # TODO: tách theo ngay_hoc hoặc theo video để thấy video nào tụt sớm
 
 # ---- Trợ giảng AI: hỏi lúc nào, ở đâu ---------------------------------------
-c = chat_with_flags()
-pos = c[["ma_tin", "ngay_hoc", "video", "vi_tri_trong_video_giay", "kenh", "kieu", "is_button", "_t"]]
+c = in_window(chat_with_flags())                              # cùng cửa sổ chung với dashboard
+pos = c[["ma_tin", "ngay_hoc", "video", "vi_tri_trong_video_giay", "kenh", "kieu", "is_button", "is_copy", "is_passive", "_t"]]
 save(pos, "chat_positions.csv")
 # QUYẾT ĐỊNH: thẻ "dùng trợ giảng AI" có tính tin bấm nút (is_button) không? Có tính kieu=reply không?
 print("Tin bấm nút:", int(c["is_button"].sum()), "/", len(c))
 print("Người có ≥1 tin (mọi loại):", c["ma_hv"].nunique(),
-      " · người có ≥1 tin TỰ VIẾT:", c.loc[~c["is_button"], "ma_hv"].nunique())
+      " · người có ≥1 tin TỰ VIẾT (bỏ nút + tin chép):", c.loc[~c["is_passive"], "ma_hv"].nunique())
 
 # ---- Sổ hiểu bài: từ ngày ra mắt ---------------------------------------------
 launch = pd.Timestamp(DECISIONS["notebook_launch"])

@@ -47,7 +47,7 @@ def active_ids(apply=True, windowed=True, sources=None, start=None):
 def self_chat(apply=True, windowed=True):
     c = chat_with_flags(apply)
     c = in_window(c) if windowed else c
-    return c[~c["is_button"]]
+    return c[~c["is_passive"]]
 
 
 # ======================================================================== N1 · Lọc tài khoản
@@ -65,7 +65,7 @@ def n1_numbers(excl: set[str], tag: str):
     act = active_ids(False) - excl
     c = chat_with_flags(False)
     c = in_window(c[~c["ma_hv"].isin(excl)])
-    cs = c[~c["is_button"]]
+    cs = c[~c["is_passive"]]
     v = vv_nofilter[~vv_nofilter["ma_hv"].isin(excl)]
     top = cs.groupby("ma_hv").size().sort_values(ascending=False)
     top_grp = l.set_index("ma_hv").loc[top.index[:10], "nhom_lop"]
@@ -212,9 +212,13 @@ metric("video_xem_het_tb_moi_nguoi_mo_video", round(vids_per.mean(), 2), f"trung
 # Trợ giảng AI
 call = in_window(chat_with_flags())
 metric("pct_hoat_dong_dung_AI_tu_viet", pct(len(set(cs_win["ma_hv"]) & a_win), len(a_win)),
-       "tin tự viết, bỏ tin bấm nút")
+       "tin tự viết: bỏ tin bấm nút VÀ tin chép nguyên câu gợi ý slide")
+metric("pct_hoat_dong_dung_AI_bo_nut_giu_tin_chep",
+       pct(len(set(call.loc[~call["is_button"], "ma_hv"]) & a_win), len(a_win)), "chỉ bỏ tin bấm nút")
 metric("pct_hoat_dong_dung_AI_ke_ca_bam_nut", pct(len(set(call["ma_hv"]) & a_win), len(a_win)))
 metric("pct_tin_bam_nut", pct(int(call["is_button"].sum()), len(call)))
+metric("pct_tin_chep_cau_goi_y", pct(int(call["is_copy"].sum()), len(call)))
+metric("pct_tin_tu_viet", pct(int((~call["is_passive"]).sum()), len(call)))
 metric("pct_hoat_dong_tra_loi_ban_hoc_AI",
        pct(len(set(call.loc[call["kieu"] == "reply", "ma_hv"]) & a_win), len(a_win)))
 

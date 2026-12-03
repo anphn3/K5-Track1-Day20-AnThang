@@ -25,11 +25,17 @@ print(f"hand-labels.csv: đã điền P1={filled[0]}/30, P2={filled[1]}/30, ch�
 print("  (nhớ: ghi_chu chỉ ghi lý do, không chép chữ người học)")
 
 # Ngữ cảnh cho từng tin ----------------------------------------------------------
-c = chat_with_flags().sort_values(["ma_hv", "video", "_t"])
-prev = c.groupby(["ma_hv", "video"])
-c["tin_truoc"] = prev["cau_hoc_vien_viet"].shift(1)
-gap = c["_t"] - prev["_t"].shift(1)
-c.loc[gap > pd.Timedelta(minutes=45), "tin_truoc"] = None  # cùng quy ước với phiếu tay
+def with_context(apply_filter: bool) -> pd.DataFrame:
+    c = chat_with_flags(apply_filter).sort_values(["ma_hv", "video", "_t"])
+    prev = c.groupby(["ma_hv", "video"])
+    c["tin_truoc"] = prev["cau_hoc_vien_viet"].shift(1)
+    gap = c["_t"] - prev["_t"].shift(1)
+    c.loc[gap > pd.Timedelta(minutes=45), "tin_truoc"] = None  # cùng quy ước với phiếu tay
+    return c
+
+
+c = with_context(True)            # mẫu 50 / 300: ĐÃ lọc tài khoản test, UAT
+c_all = with_context(False)       # phiếu 30 tin do lớp chọn sẵn, có 1 tin của TK UAT (T01993) → lấy từ data chưa lọc
 ctx_cols = ["ma_tin", "kenh", "kieu", "agent_duoc_goi", "dang_lam_bai",
             "loi_ai_dang_duoc_tra_loi", "tin_truoc", "cau_hoc_vien_viet", "is_button"]
 
@@ -42,7 +48,7 @@ save(s300, "sample300_for_model.csv", private=True)
 # QUYẾT ĐỊNH: có gửi tin is_button cho model không, hay gắn thẳng bam_nut bằng luật? Ghi vào prompt.md
 
 # 4 ----------------------------------------------------------------------------
-h = c[c["ma_tin"].isin(sheet["ma_tin"])].set_index("ma_tin").loc[sheet["ma_tin"]].reset_index()
+h = c_all[c_all["ma_tin"].isin(sheet["ma_tin"])].set_index("ma_tin").loc[sheet["ma_tin"]].reset_index()
 h.insert(0, "stt", sheet["stt"].astype(int).values)
 save(h[h["stt"] <= 15][["stt"] + ctx_cols], "hand30_half1.csv", private=True)   # dùng để SỬA prompt
 save(h[h["stt"] > 15][["stt"] + ctx_cols], "hand30_half2.csv", private=True)    # dùng để ĐO lại
