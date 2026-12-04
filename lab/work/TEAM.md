@@ -3,7 +3,7 @@
 | | Họ tên | GitHub |
 |---|---|---|
 | Người 1 | Phan Ba An | anphn3 |
-| Người 2 | Thắng *(điền họ tên đầy đủ)* | *(điền)* |
+| Người 2 | Vương Quang Thắng | vuongquangthang |
 
 ## Ai làm phần nào
 
